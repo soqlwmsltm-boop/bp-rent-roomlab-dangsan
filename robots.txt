@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roomlab-dangsan.xyz/sitemap-index.xml
